@@ -1,0 +1,33 @@
+{
+	"Classes": {
+		"classes": [
+			"_ParsedURL",
+			"CookieStore",
+			"Headers",
+			"HTTPRequest",
+			"URL",
+			"URLSearchParams"
+		]
+	},
+	"Test": {
+		"methods": [
+			"test",
+			"test_CookieStore",
+			"test_Headers",
+			"test_URL",
+			"test_URLSearchparams",
+			"test_utility"
+		]
+	},
+	"Utility": {
+		"methods": [
+			"date_getTimezoneOffset",
+			"date_rfc1123ToIsoDate",
+			"date_rfc1123ToIsoDateGmt",
+			"decodeURIComponent",
+			"encodeURIComponent",
+			"error_throw"
+		]
+	},
+	"trash": {}
+}

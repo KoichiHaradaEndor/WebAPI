@@ -1,0 +1,968 @@
+{
+	"_method_": {},
+	"cs.WebAPI": {
+		"HTTPRequest": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"URLSearchParams": {
+			"new()": {
+				"Syntax": "**.new**( *options_v* : Variant )",
+				"Params": [
+					[
+						"options_v",
+						"Variant",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"CookieStore": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"URL": {
+			"new()": {
+				"Syntax": "**.new**( *url_t* : Text; *base_v* : Variant )",
+				"Params": [
+					[
+						"url_t",
+						"Text",
+						"->"
+					],
+					[
+						"base_v",
+						"Variant",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"_ParsedURL": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"Headers": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		}
+	},
+	"HTTPRequest": {
+		"fetch()": {
+			"Syntax": "**.fetch**( *url_v* : Variant; *args_o* : Object; *waitSec_l* : Integer ) : Object",
+			"Params": [
+				[
+					"url_v",
+					"Variant",
+					"->"
+				],
+				[
+					"args_o",
+					"Object",
+					"->"
+				],
+				[
+					"waitSec_l",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	},
+	"URLSearchParams": {
+		"get size()": {
+			"Syntax": "**.get size**() : Integer",
+			"Params": [
+				[
+					"",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"append()": {
+			"Syntax": "**.append**( *key_t* : Text; *value_v* : Variant )",
+			"Params": [
+				[
+					"key_t",
+					"Text",
+					"->"
+				],
+				[
+					"value_v",
+					"Variant",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get()": {
+			"Syntax": "**.get**( *key_t* : Text ) : Variant",
+			"Params": [
+				[
+					"key_t",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"delete()": {
+			"Syntax": "**.delete**( *key_t* : Text; *value_v* : Variant )",
+			"Params": [
+				[
+					"key_t",
+					"Text",
+					"->"
+				],
+				[
+					"value_v",
+					"Variant",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"has()": {
+			"Syntax": "**.has**( *key_t* : Text; *value_v* : Variant ) : Boolean",
+			"Params": [
+				[
+					"key_t",
+					"Text",
+					"->"
+				],
+				[
+					"value_v",
+					"Variant",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"entries()": {
+			"Syntax": "**.entries**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"keys()": {
+			"Syntax": "**.keys**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"forEach()": {
+			"Syntax": "**.forEach**( *callBack_o* : 4D.Function; *thisArg_o* : Object )",
+			"Params": [
+				[
+					"callBack_o",
+					"4D.Function",
+					"->"
+				],
+				[
+					"thisArg_o",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"getAll()": {
+			"Syntax": "**.getAll**( *key_t* : Text ) : Collection",
+			"Params": [
+				[
+					"key_t",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"sort()": {
+			"Syntax": "**.sort**()",
+			"Params": [],
+			"Summary": ""
+		},
+		"set()": {
+			"Syntax": "**.set**( *key_t* : Text; *value_v* : Variant )",
+			"Params": [
+				[
+					"key_t",
+					"Text",
+					"->"
+				],
+				[
+					"value_v",
+					"Variant",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"toString()": {
+			"Syntax": "**.toString**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"values()": {
+			"Syntax": "**.values**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	},
+	"CookieStore": {
+		"set()": {
+			"Syntax": "**.set**( *cookie_t* : Text; *origin_v* : Variant )",
+			"Params": [
+				[
+					"cookie_t",
+					"Text",
+					"->"
+				],
+				[
+					"origin_v",
+					"Variant",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"delete()": {
+			"Syntax": "**.delete**( *cookieName_t* : Text; *url_v* : Variant )",
+			"Params": [
+				[
+					"cookieName_t",
+					"Text",
+					"->"
+				],
+				[
+					"url_v",
+					"Variant",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"toString()": {
+			"Syntax": "**.toString**( *url_v* : Variant ) : Text",
+			"Params": [
+				[
+					"url_v",
+					"Variant",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	},
+	"URL": {
+		"get hash()": {
+			"Syntax": "**.get hash**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get username()": {
+			"Syntax": "**.get username**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set hash()": {
+			"Syntax": "**.set hash**( *hash_t* : Text )",
+			"Params": [
+				[
+					"hash_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get host()": {
+			"Syntax": "**.get host**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set host()": {
+			"Syntax": "**.set host**( *host_t* : Text )",
+			"Params": [
+				[
+					"host_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get hostname()": {
+			"Syntax": "**.get hostname**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set hostname()": {
+			"Syntax": "**.set hostname**( *hostname_t* : Text )",
+			"Params": [
+				[
+					"hostname_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get href()": {
+			"Syntax": "**.get href**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set href()": {
+			"Syntax": "**.set href**( *href_t* : Text )",
+			"Params": [
+				[
+					"href_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get origin()": {
+			"Syntax": "**.get origin**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get password()": {
+			"Syntax": "**.get password**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set password()": {
+			"Syntax": "**.set password**( *password_t* : Text )",
+			"Params": [
+				[
+					"password_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get searchParams()": {
+			"Syntax": "**.get searchParams**() : cs.WebAPI.URLSearchParams",
+			"Params": [
+				[
+					"",
+					"cs.WebAPI.URLSearchParams",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set search()": {
+			"Syntax": "**.set search**( *search_t* : Text )",
+			"Params": [
+				[
+					"search_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get pathname()": {
+			"Syntax": "**.get pathname**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set pathname()": {
+			"Syntax": "**.set pathname**( *pathname_t* : Text )",
+			"Params": [
+				[
+					"pathname_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get port()": {
+			"Syntax": "**.get port**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set port()": {
+			"Syntax": "**.set port**( *port_t* : Text )",
+			"Params": [
+				[
+					"port_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get protocol()": {
+			"Syntax": "**.get protocol**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set protocol()": {
+			"Syntax": "**.set protocol**( *protocol_t* : Text )",
+			"Params": [
+				[
+					"protocol_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get search()": {
+			"Syntax": "**.get search**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set username()": {
+			"Syntax": "**.set username**( *username_t* : Text )",
+			"Params": [
+				[
+					"username_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"toString()": {
+			"Syntax": "**.toString**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	},
+	"_ParsedURL": {
+		"set hash()": {
+			"Syntax": "**.set hash**( *hash_t* : Text )",
+			"Params": [
+				[
+					"hash_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get username()": {
+			"Syntax": "**.get username**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get protocol()": {
+			"Syntax": "**.get protocol**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set username()": {
+			"Syntax": "**.set username**( *username_t* : Text )",
+			"Params": [
+				[
+					"username_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"set protocol()": {
+			"Syntax": "**.set protocol**( *protocol_t* : Text )",
+			"Params": [
+				[
+					"protocol_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get hostname()": {
+			"Syntax": "**.get hostname**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get password()": {
+			"Syntax": "**.get password**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get credential()": {
+			"Syntax": "**.get credential**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set password()": {
+			"Syntax": "**.set password**( *password_t* : Text )",
+			"Params": [
+				[
+					"password_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"set hostname()": {
+			"Syntax": "**.set hostname**( *hostname_t* : Text )",
+			"Params": [
+				[
+					"hostname_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get port()": {
+			"Syntax": "**.get port**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set port()": {
+			"Syntax": "**.set port**( *port_t* : Text )",
+			"Params": [
+				[
+					"port_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get host()": {
+			"Syntax": "**.get host**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get directories()": {
+			"Syntax": "**.get directories**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set directories()": {
+			"Syntax": "**.set directories**( *directories_c* : Collection )",
+			"Params": [
+				[
+					"directories_c",
+					"Collection",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get resource()": {
+			"Syntax": "**.get resource**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set resource()": {
+			"Syntax": "**.set resource**( *resource_t* : Text )",
+			"Params": [
+				[
+					"resource_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"set search()": {
+			"Syntax": "**.set search**( *search_t* : Text )",
+			"Params": [
+				[
+					"search_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get searchParams()": {
+			"Syntax": "**.get searchParams**() : cs.WebAPI.URLSearchParams",
+			"Params": [
+				[
+					"",
+					"cs.WebAPI.URLSearchParams",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get pathname()": {
+			"Syntax": "**.get pathname**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set pathname()": {
+			"Syntax": "**.set pathname**( *pathname_t* : Text )",
+			"Params": [
+				[
+					"pathname_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get search()": {
+			"Syntax": "**.get search**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get hash()": {
+			"Syntax": "**.get hash**() : Text",
+			"Params": [
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	},
+	"Headers": {
+		"append()": {
+			"Syntax": "**.append**( *name_t* : Text; *value_t* : Text )",
+			"Params": [
+				[
+					"name_t",
+					"Text",
+					"->"
+				],
+				[
+					"value_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"get()": {
+			"Syntax": "**.get**( *name_t* : Text ) : Text",
+			"Params": [
+				[
+					"name_t",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"delete()": {
+			"Syntax": "**.delete**( *name_t* : Text )",
+			"Params": [
+				[
+					"name_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"has()": {
+			"Syntax": "**.has**( *name_t* : Text ) : Boolean",
+			"Params": [
+				[
+					"name_t",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"entries()": {
+			"Syntax": "**.entries**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"forEach()": {
+			"Syntax": "**.forEach**( *callBack_o* : 4D.Function; *thisArg_o* : Object )",
+			"Params": [
+				[
+					"callBack_o",
+					"4D.Function",
+					"->"
+				],
+				[
+					"thisArg_o",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"keys()": {
+			"Syntax": "**.keys**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"getSetCookie()": {
+			"Syntax": "**.getSetCookie**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"set()": {
+			"Syntax": "**.set**( *name_t* : Text; *value_t* : Text )",
+			"Params": [
+				[
+					"name_t",
+					"Text",
+					"->"
+				],
+				[
+					"value_t",
+					"Text",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"values()": {
+			"Syntax": "**.values**() : Collection",
+			"Params": [
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		}
+	}
+}
