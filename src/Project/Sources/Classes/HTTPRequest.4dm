@@ -50,7 +50,14 @@ Function fetch($url_v : Variant; $args_o : Object; $waitSec_l : Integer) : Objec
 	$options_o.dataType:=$args_o.dataType || "auto"
 	$options_o.decodeData:=$args_o.decodeData || False:C215
 	$options_o.encoding:=$args_o.encoding || "UTF-8"
-	$options_o.headers:=$args_o.headers || {}
+	Case of 
+		: ($args_o.headers=Null:C1517) || (Value type:C1509($args_o.headers)#Is object:K8:27)
+			$options_o.headers:={}
+		: (OB Instance of:C1731($args_o.headers; cs:C1710.Headers))
+			$options_o.headers:=$args_o.headers.toObject()
+		Else 
+			$options_o.headers:=$args_o.headers
+	End case 
 	$options_o.method:=$args_o.method || HTTP GET method:K71:1
 	$options_o.minTLSVersion:=$args_o.minTLSVersion || "TLSv1_2"
 	If ($args_o.onData#Null:C1517)
