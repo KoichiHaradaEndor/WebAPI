@@ -77,7 +77,7 @@ Function getSetCookie() : Collection
 	
 	$name_t:="Set-Cookie"
 	If (This:C1470.has($name_t)=False:C215)
-		return 
+		return []
 	End if 
 	
 	return This:C1470._headers[$name_t]
@@ -114,4 +114,19 @@ Function values() : Collection
 		$values_c.push(This:C1470._headers[$key_t].join(This:C1470._seperator))
 	End for each 
 	return $values_c
+	
+Function toObject() : Object
+	
+	var $headers_o : Object:={}
+	var $key_t; $cookie_t : Text
+	
+	For each ($key_t; This:C1470._headers)
+		If ($key_t="Set-Cookie")
+			$headers_o[$key_t]:=This:C1470.getSetCookie()
+		Else 
+			$headers_o[$key_t]:=This:C1470.get($key_t)
+		End if 
+	End for each 
+	
+	return $headers_o
 	

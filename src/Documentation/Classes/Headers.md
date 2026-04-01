@@ -118,7 +118,7 @@ $headers_o.get("Content-Type")
 
 ### .getSetCookie(): Collection
 
-レスポンスに関連付けられた `Headers` オブジェクト内で、`Set-Cookie` ヘッダーに設定されたすべての値のコレクションを返します。
+レスポンスに関連付けられた `Headers` オブジェクト内で、`Set-Cookie` ヘッダーに設定されたすべての値のコレクションを返します。`Set-Cookie` ヘッダーが設定されていない場合、このメソッドは空のコレクションを返します。
 
 ```4d
 var $headers_o : cs.WebAPI.Headers
@@ -190,4 +190,21 @@ $headers_o.append("Vary"; "Accept-Language")
 $values_c:=$headers_o.values()
 // $values_c は以下の通り
 // ["text/xml"; "Accept-Language"]
+```
+
+### .toObject(): Object
+
+`Headers` オブジェクトに設定されたすべてのエントリーを、4Dで利用可能なオブジェクトとして返します。
+
+```4d
+var $headers4d_o: Object
+var $headers_o : cs.WebAPI.Headers
+$headers_o:=cs.WebAPI.Headers.new()
+$headers_o.append("Content-Type"; "text/xml")
+$headers_o.append("Vary"; "Accept-Language")
+$headers4d_o:=$headers_o.toObject()
+// {
+//    "Content-Type" : "text/xml",
+//    "Vary" : "Accept-Language",
+// }
 ```
